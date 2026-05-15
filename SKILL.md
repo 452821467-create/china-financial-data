@@ -242,7 +242,7 @@ Affair.parse(downdir='./financial_data')
 import tushare as ts
 
 # 设置token（在 https://tushare.pro 注册获取）
-ts.set_token('dd4f9a4de6aa23186d1f681c1056ab2e8dab6e7c919edeb7ca90329e')
+ts.set_token('your_token_here')  # 在 https://tushare.pro 注册获取
 pro = ts.pro_api()
 ```
 
